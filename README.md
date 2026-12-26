@@ -1,6 +1,6 @@
-# Wuthering Waves Proton FG compatibility package
+# RTX 30 Proton frame generation compatibility package
 
-An experimental Linux/Proton compatibility package for `dlssg_for_sm86` on RTX 30 GPUs. It creates a separate DW-Proton copy with the [dlssg-open](https://github.com/dniminenn/dlssg-open) CUDA bridge and modified DXVK-NVAPI. Proton, the game, NVIDIA DLSS binaries and `dlssg_for_sm86` are not included.
+An experimental Linux/Proton compatibility package for `dlssg_for_sm86` on RTX 30 GPUs. It may also help other D3D12 games, but only the configuration below has been tested. It creates a separate DW-Proton copy with the [dlssg-open](https://github.com/dniminenn/dlssg-open) CUDA bridge and modified DXVK-NVAPI. Proton, the game, NVIDIA DLSS binaries and `dlssg_for_sm86` are not included.
 
 ## Tested configuration
 
